@@ -1,0 +1,8 @@
+venv/
+vox.env
+*.ppn
+*.pyc
+__pycache__/
+vox-metrics.jsonl
+*.jsonl
+.env
